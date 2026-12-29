@@ -1,0 +1,69 @@
+{
+  "name": "roblox",
+  "displayName": "Roblox Studio",
+  "version": "0.1.0",
+  "minAppVersion": "0.0.0-beta.6.1",
+  "description": {
+    "en": "Build Roblox games with Roblox Studio beside the chat: a live viewport, scripts synced with project files, and playtests that report each error by file and line",
+    "zh-CN": "边聊边做 Roblox 游戏：对话旁就是 Studio 实时视口，脚本与项目文件双向同步，试玩报错直接定位到文件和行号"
+  },
+  "about": {
+    "en": "Connects OhMyGame to the Roblox Studio on your computer through the MCP server built into Studio, so there is nothing to install inside Studio.\n\nOrbit the live viewport and send what you see to chat, browse the Explorer, and press Play without leaving the conversation. Scripts live as Luau files in your project and sync both ways; edits made in Studio are never overwritten silently. Agents can run Luau, playtest, take screenshots, read errors mapped back to your files, and upload project art to your Roblox account when you approve it.\n\nNeeds a current Roblox Studio with “Enable Studio as MCP server” turned on. Not affiliated with Roblox Corporation.",
+    "zh-CN": "通过 Roblox Studio 自带的 MCP 服务器，把 OhMyGame 和你电脑上的 Studio 连起来，不需要在 Studio 里另装任何东西。\n\n在面板里转动实时视口，把看到的画面发到对话；浏览资源管理器，不离开对话就能开始试玩。脚本以 Luau 文件保存在项目里，双向同步，绝不会悄悄覆盖你在 Studio 里的改动。智能体可以运行 Luau、试玩、截图、读取对应到项目文件的报错，并在你同意后把项目素材上传到你的 Roblox 账号。\n\n需要较新的 Roblox Studio，并打开“Enable Studio as MCP server”。本插件与 Roblox Corporation 无关联。"
+  },
+  "homepage": "https://create.roblox.com/docs/studio/mcp",
+  "icon": "assets/icon.svg",
+  "categories": ["engine", "testing"],
+  "programs": {
+    "studio": {
+      "about": {
+        "en": "Roblox Studio, from create.roblox.com",
+        "zh-CN": "Roblox Studio，从 create.roblox.com 下载"
+      },
+      "find": [
+        "%LOCALAPPDATA%/Roblox/Versions/version-*/RobloxStudioBeta.exe",
+        "%PROGRAMFILES(X86)%/Roblox/Versions/version-*/RobloxStudioBeta.exe",
+        "/Applications/RobloxStudio.app/Contents/MacOS/RobloxStudio",
+        "~/Applications/RobloxStudio.app/Contents/MacOS/RobloxStudio"
+      ]
+    },
+    "studio-mcp": {
+      "about": {
+        "en": "The MCP server that comes with Roblox Studio (StudioMCP); update Studio if it is missing",
+        "zh-CN": "Roblox Studio 自带的 MCP 服务器（StudioMCP）；如果找不到，请更新 Studio"
+      },
+      "find": [
+        "%LOCALAPPDATA%/Roblox/Versions/version-*/StudioMCP.exe",
+        "%PROGRAMFILES(X86)%/Roblox/Versions/version-*/StudioMCP.exe",
+        "/Applications/RobloxStudio.app/Contents/MacOS/StudioMCP",
+        "~/Applications/RobloxStudio.app/Contents/MacOS/StudioMCP"
+      ]
+    }
+  },
+  "entries": "./entries.mjs",
+  "pages": [
+    {
+      "id": "studio",
+      "place": "project",
+      "file": "pages/panel.html",
+      "title": "Roblox Studio",
+      "area": "right"
+    }
+  ],
+  "skills": "./skills",
+  "templates": "./templates",
+  "try": [
+    {
+      "en": "Make a Roblox obby with five checkpoints and moving platforms, then playtest it in Studio.",
+      "zh-CN": "做一个 Roblox 跑酷关卡，要有五个存档点和移动平台，做完在 Studio 里试玩一遍。"
+    },
+    {
+      "en": "Pull the scripts out of my open Roblox place and tell me what could break.",
+      "zh-CN": "把我在 Studio 里打开的 Roblox 作品的脚本拉到项目里，看看哪里可能出问题。"
+    },
+    {
+      "en": "Playtest my Roblox game and fix every error it reports.",
+      "zh-CN": "试玩我的 Roblox 游戏，把报的错都修好。"
+    }
+  ]
+}
