@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="2" x2="54" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#36b1ff" />
+      <stop offset="1" stop-color="#0a5fd6" />
+    </linearGradient>
+    <linearGradient id="top" x1="20" y1="14" x2="44" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#e3f1ff" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.5" />
+  <path d="M32 57 10 45l22-12 22 12Z" fill="#04327e" fill-opacity="0.34" />
+  <path d="M11.500 26.500 32 38v16L11.500 42.500Z" fill="#b5d8ff" stroke="#b5d8ff" stroke-width="2" stroke-linejoin="round" />
+  <path d="M52.500 26.500 32 38v16l20.500-11.500Z" fill="#64a9f5" stroke="#64a9f5" stroke-width="2" stroke-linejoin="round" />
+  <path d="M32 15 52.500 26.500 32 38 11.500 26.500Z" fill="url(#top)" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" />
+  <path d="M21 19v6.500c0 3.300 4.900 6 11 6s11-2.700 11-6V19Z" fill="#f59a0b" />
+  <ellipse cx="32" cy="18.500" rx="11" ry="6" fill="#ffcf3f" />
+</svg>
